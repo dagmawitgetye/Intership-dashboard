@@ -1,0 +1,1 @@
+"# Intership-dashboard"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/dagmawitgetye/Intership-dashboard.gitgit push -u origin main
